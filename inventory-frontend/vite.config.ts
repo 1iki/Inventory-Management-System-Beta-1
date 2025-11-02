@@ -5,6 +5,7 @@ import path from 'path'
 
 // https://vitejs.dev/config/
 export default defineConfig({
+  base: '/Inventory-Management-System-Beta-1/',
   plugins: [
     react({
       babel: {
